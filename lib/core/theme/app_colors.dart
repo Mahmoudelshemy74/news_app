@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 abstract class AppColors {
@@ -10,12 +9,12 @@ abstract class AppColors {
   Color get onError;
   Color get surface;
   Color get onSurface;
-  bool get brightness;
+  Brightness get brightness; 
 }
 
 class DarkThemeColors extends AppColors {
   @override
-  bool get brightness => true;
+  Brightness get brightness => Brightness.dark; 
 
   @override
   Color get primary => Color(0xFFFFFFFF);
@@ -44,7 +43,8 @@ class DarkThemeColors extends AppColors {
 
 class LightThemeColors extends AppColors {
   @override
-  bool get brightness => true;
+  Brightness get brightness => Brightness.light; 
+
   @override
   Color get primary => Color(0xff171717);
 

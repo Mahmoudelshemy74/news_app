@@ -6,7 +6,7 @@ class AppTheme {
   AppTheme({required this.colors});
   ThemeData get theme => ThemeData(
     colorScheme: ColorScheme(
-      brightness:Brightness.light ,
+      brightness: colors.brightness, 
       primary: colors.primary,
       onPrimary: colors.onPrimary,
       secondary: colors.secondary,

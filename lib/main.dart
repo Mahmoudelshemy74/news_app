@@ -2,13 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:news_app/core/providers/app_config_provider.dart';
 import 'package:news_app/core/theme/app_colors.dart';
 import 'package:news_app/core/theme/theme.dart';
-import 'package:news_app/screens/home_screen.dart';
+import 'package:news_app/Presentation/home/home_screen.dart';
 import 'package:provider/provider.dart';
-
 void main() {
   runApp(const NewsApp());
 }
-
 class NewsApp extends StatelessWidget {
   const NewsApp({super.key});
 

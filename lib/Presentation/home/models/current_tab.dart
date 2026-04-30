@@ -1,0 +1,3 @@
+enum SelectedTab{
+  homeTab , newsTab
+}
