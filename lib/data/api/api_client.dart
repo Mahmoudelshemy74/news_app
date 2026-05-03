@@ -58,16 +58,16 @@ class ApiClient {
     _selectedCategory = null;
   }
 
-  Future<ArticlesResponse> getArticles(String sourceId) async {
+  Future<Articles> getArticles(String sourceId) async {
     var response = await _dio.get(
       "/v2/top-headlines",
       queryParameters: {"sources": sourceId},
     );
-    return ArticlesResponse.fromJson(response.data);
+    return Articles.fromJson(response.data);
   }
 
   // for search bar in home screen 
-  Future<ArticlesResponse> searchArticles(String query) async {
+  Future<Articles> searchArticles(String query) async {
     var response = await _dio.get(
       "/v2/everything",
       queryParameters: {
@@ -77,6 +77,6 @@ class ApiClient {
         "language": "en",
       },
     );
-    return ArticlesResponse.fromJson(response.data);
+    return Articles.fromJson(response.data);
   }
 }

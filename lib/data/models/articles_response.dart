@@ -1,16 +1,16 @@
-class ArticlesResponse {
+class Articles {
   final String? status;
   final int? totalResults;
   final List<ArticleResponse> articles;
 
-  ArticlesResponse({
+  Articles({
     this.status,
     this.totalResults,
     required this.articles,
   });
 
-  factory ArticlesResponse.fromJson(Map<String, dynamic> json) {
-    return ArticlesResponse(
+  factory Articles.fromJson(Map<String, dynamic> json) {
+    return Articles(
       status: json['status'],
       totalResults: json['totalResults'],
       articles: (json['articles'] as List)
